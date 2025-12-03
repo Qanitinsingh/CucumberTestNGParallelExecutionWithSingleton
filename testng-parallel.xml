@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParallelCucumberSuite" parallel="tests" thread-count="2">
+    <test name="ParallelScenarios">
+        <!-- no browser parameter here; Hooks checks tags or -Dbrowser property -->
+        <classes>
+            <class name="parallel.runner.ParallelExecution"/>
+        </classes>
+    </test>
+</suite>
